@@ -285,7 +285,15 @@ export const discount_RobotChassisKit = 14;
 export const price_RoboticArm5Dof = 2000;
 export const oldPrice_RoboticArm5Dof = 2200;
 export const discount_RoboticArm5Dof = 20;
+//--------------------ICs-----------------------
+export const price_Cd4017 = 20;
+export const oldPrice_Cd4017 = 30;
+export const discount_Cd4017 = 20;
 //--------------------Resistors-----------------------
+export const price_Resistor330Ohm10pcs = 3.5;
+export const oldPrice_Resistor330Ohm10pcs = null;
+export const discount_Resistor330Ohm10pcs = 0;
+
 export const price_Diode1n4007 = 2;
 export const oldPrice_Diode1n4007 = 3;
 export const discount_Diode1n4007 = 20;
