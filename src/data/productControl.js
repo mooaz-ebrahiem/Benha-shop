@@ -34,7 +34,7 @@ export const price_ArduinoUsbCable = 30;
 export const oldPrice_ArduinoUsbCable = 45;
 export const discount_ArduinoUsbCable = 20;
 
-export const price_Lm2596BuckConverter = 50;
+export const price_Lm2596BuckConverter = 55;
 export const oldPrice_Lm2596BuckConverter = 80;
 export const discount_Lm2596BuckConverter = 50;
 // ----------Esp32-------------
