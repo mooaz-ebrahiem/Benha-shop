@@ -134,6 +134,10 @@ export const price_Battery18650 = 70;
 export const oldPrice_Battery18650 = 100;
 export const discount_Battery18650 = 20;
 
+export const price_Battery9VToshiba = 70;
+export const oldPrice_Battery9VToshiba = 80;
+export const discount_Battery9VToshiba = 17;
+
 export const price_LithiumBatteryCharger3s = 205;
 export const oldPrice_LithiumBatteryCharger3s = 275;
 export const discount_LithiumBatteryCharger3s = 25;
@@ -369,6 +373,14 @@ export const discount_FemaleDcJack = 20;
 export const price_PairDcJack = 20;
 export const oldPrice_PairDcJack = 15;
 export const discount_PairDcJack = 20;
+
+export const price_BatteryClip9vPowerPlug = 13;
+export const oldPrice_BatteryClip9vPowerPlug = 20;
+export const discount_BatteryClip9vPowerPlug = 30;
+
+export const price_BatteryClip9v = 7;
+export const oldPrice_BatteryClip9v = null;
+export const discount_BatteryClip9v = null;
 
 
 
