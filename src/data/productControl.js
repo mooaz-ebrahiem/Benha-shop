@@ -134,6 +134,10 @@ export const price_Battery18650 = 70;
 export const oldPrice_Battery18650 = 100;
 export const discount_Battery18650 = 20;
 
+export const price_LithiumBatteryCharger3s = 205;
+export const oldPrice_LithiumBatteryCharger3s = 275;
+export const discount_LithiumBatteryCharger3s = 25;
+
 export const price_BatteryHolder3AA = 15;
 export const oldPrice_BatteryHolder3AA = 20;
 export const discount_BatteryHolder3AA = 20;
