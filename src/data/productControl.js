@@ -78,6 +78,10 @@ export const price_Tcs34725 = 390;
 export const oldPrice_Tcs34725 = 475;
 export const discount_Tcs34725 = 32;
 
+export const price_Tcs3200 = 300;
+export const oldPrice_Tcs3200 = 350;
+export const discount_Tcs3200 = 20;
+
 export const price_UltrasonicHolder = 17;
 export const oldPrice_UltrasonicHolder = 25;
 export const discount_UltrasonicHolder = 20;
